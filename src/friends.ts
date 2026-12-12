@@ -119,5 +119,11 @@ export const friends: {
 			desc: "永远相信美好的事情即将发生",
 			avatar: "https://www.xiexianguang.com/favicon.ico",
 			url: "https://www.xiexianguang.com/",
-		}
+		},
+		{
+			name: "advan10's home",
+			desc: "Be a fish.",
+			avatar: "https://cfr2-images-1.advan10.com/mpuyrvc2dph67sd2tmup3j7e.webp",
+			url: "https://advan10.com/",
+		},
 	];
